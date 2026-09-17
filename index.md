@@ -1,6 +1,6 @@
 # Политика конфиденциальности NetCheck
 
-**Дата вступления в силу: [ЗАПОЛНИТЕ ДАТУ ПЕРЕД ПУБЛИКАЦИЕЙ]**
+Дата вступления в силу: 18.09.26
 
 Этот документ должен быть размещён по публичной ссылке (URL) — она указывается
 при подаче приложения во все магазины (Google Play, RuStore, AppGallery,
@@ -141,14 +141,14 @@ Yandex Mobile Ads для показа рекламы (см. п. 2.6).
 ## 8. Связь с нами
 
 По вопросам, связанным с данной политикой или обработкой данных, пишите на
-**[УКАЖИТЕ EMAIL]**.
+ra1111vvhh@gmail.com
 
 ---
 ---
 
 # Privacy Policy (English)
 
-**Effective date: [FILL IN BEFORE PUBLISHING]**
+Effective date: 18.09.26
 
 ## Summary
 
@@ -264,4 +264,4 @@ is always available at the URL provided in the store listing.
 ## 12. Contact
 
 For questions about this policy or data handling, contact:
-**[FILL IN YOUR EMAIL]**.
+ra1111vvhh@gmail.com.
