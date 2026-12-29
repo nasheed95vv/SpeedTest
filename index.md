@@ -1,6 +1,11 @@
 # Политика конфиденциальности NetCheck
 
-Дата вступления в силу: 18.09.26
+**Дата вступления в силу: 29 декабря 2026 г.**
+
+Этот документ должен быть размещён по публичной ссылке (URL) — она указывается
+при подаче приложения во все магазины (Google Play, RuStore, AppGallery,
+Galaxy Store, GetApps и другие). Как разместить — см. `README.md`, раздел
+"Куда положить политику конфиденциальности".
 
 ---
 
@@ -14,8 +19,8 @@ NetCheck не требует регистрации и не собирает п�
 
 ## 1. Кто мы
 
-Разработчик приложения NetCheck: Studia ISLAM.
-Контакт для вопросов о конфиденциальности: ra1111vvhh@gmail.com .
+Разработчик приложения NetCheck: **STUDIAISLAM**.
+Контакт для вопросов о конфиденциальности: **[УКАЖИТЕ EMAIL]**.
 
 ## 2. Какие данные обрабатывает приложение
 
@@ -72,23 +77,25 @@ NetCheck не запрашивает регистрацию и не привяз
 разрешения все остальные функции приложения (в том числе тест скорости)
 работают в полном объёме.
 
-### 2.6. Реклама (Yandex Mobile Ads)
-Приложение показывает рекламу через SDK **Yandex Mobile Ads** (Рекламная
-сеть Яндекса): небольшой баннер внизу каждого экрана и, изредка,
-полноэкранное объявление при активном взаимодействии с приложением
-(переключение между разделами или повторный запуск теста скорости —
-реклама показывается не хаотично, а по предсказуемому счётчику действий).
-Баннер всегда занимает собственное, заранее отведённое место на экране и
-не перекрывает кнопки или текст приложения.
+### 2.6. Возраст и реклама (Yandex Mobile Ads)
+При первом запуске приложение спрашивает возраст. Введённое число не
+сохраняется: на устройстве в зашифрованном виде хранится только группа —
+«младше 13» или «13 и старше». Пока возраст не указан, рекламный SDK не
+запускается и реклама не запрашивается.
 
-Для показа и подбора рекламы этот SDK может использовать **рекламный
-идентификатор устройства (Advertising ID)** — обезличенный идентификатор,
-который можно в любой момент сбросить или ограничить в настройках Android
-(Настройки → Google/Конфиденциальность → Реклама). NetCheck не связывает
-этот идентификатор с именем, email или другими персональными данными —
-такими данными приложение просто не располагает. Обработка данных на
-стороне рекламного SDK регулируется политикой конфиденциальности Яндекса:
-https://yandex.ru/legal/confidential/
+- **Младше 13 лет:** реклама отключена полностью. Рекламный SDK не
+  запускается, рекламных запросов нет.
+- **13 лет и старше:** после ответа запускается SDK **Yandex Mobile Ads**:
+  баннер внизу экранов и изредка полноэкранное объявление (по счётчику
+  переключений вкладок и запусков теста).
+
+**Приложение не запрашивает разрешение на рекламный идентификатор (AD_ID).**
+Отслеживание местоположения рекламным SDK выключено, согласие на обработку
+персональных данных для рекламы передаётся как отсутствующее, передача
+рекламной статистики в аналитику приложения отключена. Для показа рекламы SDK
+всё же может обрабатывать технические данные: IP-адрес, модель устройства,
+версию ОС, язык, сведения о приложении, внутренние идентификаторы SDK и данные
+о показах и нажатиях. В состав рекламного SDK входит библиотека AppMetrica (Яндекс), необходимая для его работы. Политика Яндекса: https://yandex.ru/legal/confidential/
 
 ## 3. Разрешения приложения и зачем они нужны
 
@@ -98,7 +105,6 @@ https://yandex.ru/legal/confidential/
 | ACCESS_NETWORK_STATE | Определить, подключены ли вы к сети, и её тип (Wi-Fi/моб.) |
 | ACCESS_WIFI_STATE | Прочитать технические параметры Wi-Fi (скорость канала, частота, уровень сигнала) |
 | NEARBY_WIFI_DEVICES (Android 13+) / ACCESS_FINE_LOCATION (Android ≤12) | Только чтобы показать имя (SSID) текущей Wi-Fi сети; координаты не используются |
-| Рекламный идентификатор (AD_ID) | Добавляется автоматически SDK Yandex Mobile Ads для показа и персонализации рекламы |
 
 Приложению не требуются разрешения на камеру, микрофон, контакты, SMS,
 телефон, хранилище фото/видео и другие подобные.
@@ -109,23 +115,20 @@ https://yandex.ru/legal/confidential/
 данные пользователей самостоятельно. Взаимодействие с внешними сторонами
 ограничено: (а) прямым сетевым запросом с устройства пользователя к
 публичной инфраструктуре Cloudflare для целей самого теста скорости (см.
-п. 2.4), и (б) обработкой рекламного идентификатора устройства сервисом
-Yandex Mobile Ads для показа рекламы (см. п. 2.6).
+п. 2.4), и (б) обработкой технических данных сервисом
+Yandex Mobile Ads для показа рекламы (только 13+) (см. п. 2.6).
 
 ## 5. Дети
-
-Приложение не предназначено специально для детей. Поскольку приложение
-показывает рекламу, важно учитывать её отдельно: реклама в приложении не
-таргетируется на детскую аудиторию, и приложение не заявлено как
-предназначенное для детей.
+Приложение не предназначено специально для детей. Если указан возраст младше
+13 лет, реклама отключается полностью, а рекламный SDK не запускается.
 
 ## 6. Хранение и удаление данных
 
 Все данные приложения (история тестов, настройки) хранятся локально в
 песочнице приложения на устройстве Android и автоматически удаляются при
 удалении приложения. Также историю можно очистить вручную в любой момент.
-Рекламный идентификатор устройства управляется на уровне самой ОС Android
-(можно сбросить или ограничить в настройках телефона в любой момент).
+Приложение не запрашивает рекламный идентификатор. Чтобы заново пройти
+экран возраста, очистите данные приложения в настройках Android.
 
 ## 7. Изменения политики
 
@@ -135,14 +138,14 @@ Yandex Mobile Ads для показа рекламы (см. п. 2.6).
 ## 8. Связь с нами
 
 По вопросам, связанным с данной политикой или обработкой данных, пишите на
-ra1111vvhh@gmail.com
+**ra1111vvhh@gmail.com**.
 
 ---
 ---
 
 # Privacy Policy (English)
 
-Effective date: 18.09.26
+**Effective date: December 29, 2026**
 
 ## Summary
 
@@ -202,21 +205,25 @@ for display. It is requested only when you open the "Network" tab and tap
 "Allow" — not on first launch — and every other feature of the app,
 including the speed test, works fully without it.
 
-## 6. Advertising (Yandex Mobile Ads)
+## 6. Age and advertising (Yandex Mobile Ads)
 
-The app displays ads via the **Yandex Mobile Ads** SDK (Yandex Advertising
-Network): a small banner at the bottom of each screen, and occasionally a
-full-screen ad tied to active use of the app (switching between sections or
-restarting the speed test — ads are shown on a predictable action counter,
-not randomly). The banner always occupies its own reserved space on screen
-and never covers app buttons or text.
+On first launch the app asks for your age. The number itself is not saved: only
+the group ("under 13" or "13 or older") is stored on the device, encrypted.
+Until the age is given, the ad SDK is not started and no ads are requested.
 
-To select and serve ads, this SDK may use your device's **Advertising ID**
-— a resettable, non-personal identifier you can reset or limit anytime in
-Android settings (Settings → Google/Privacy → Ads). NetCheck does not link
-this identifier to a name, email, or other personal data — the app simply
-does not have such data. Data handling on the ad SDK's side is governed by
-Yandex's own privacy policy: https://yandex.com/legal/confidential/
+- **Under 13:** advertising is fully disabled. The ad SDK is not started and no
+  ad requests are made.
+- **13 or older:** the **Yandex Mobile Ads** SDK starts after the answer and
+  shows a banner at the bottom of screens and occasional full-screen ads (based
+  on a counter of tab switches and test starts).
+
+**The app does not request the advertising ID permission (AD_ID).** Location
+tracking by the ad SDK is off, user consent for personal data processing is
+reported as not given, and sharing ad statistics with app analytics is off. To
+serve ads the SDK may still process technical data: IP address, device model,
+OS version, language, app information, internal SDK identifiers, and ad
+impression and click data. The ad SDK includes the AppMetrica library
+(Yandex), which it needs to work. Yandex policy: https://yandex.com/legal/confidential/
 
 ## 7. Permissions and their purpose
 
@@ -226,29 +233,26 @@ Yandex's own privacy policy: https://yandex.com/legal/confidential/
 | ACCESS_NETWORK_STATE | Detect connection presence/type (Wi-Fi/mobile) |
 | ACCESS_WIFI_STATE | Read Wi-Fi technical parameters (link speed, frequency, signal) |
 | NEARBY_WIFI_DEVICES (Android 13+) / ACCESS_FINE_LOCATION (Android ≤12) | Only to display current Wi-Fi SSID; coordinates are never used |
-| Advertising ID (AD_ID) | Added automatically by the Yandex Mobile Ads SDK to show and personalize ads |
 
 ## 8. Third-party sharing
 
 The developer does not sell, share, or publish any user data directly.
 External interaction is limited to: (a) a direct network request from the
 user's device to Cloudflare's public infrastructure for the speed test
-itself (see section 4), and (b) processing of the device's advertising
-identifier by Yandex Mobile Ads to serve ads (see section 6).
+itself (see section 4), and (b) processing of technical data
+by Yandex Mobile Ads to serve ads (13+ only) (see section 6).
 
 ## 9. Children
 
-The app is not directed at children. Because the app displays ads, note
-that ads are not targeted at children, and the app is not declared as
-"designed for children."
+The app is not directed at children. If the age given is under 13, advertising
+is fully disabled and the ad SDK is not started.
 
 ## 10. Data retention and deletion
 
 All app data (test history, settings) is stored locally in the app's sandbox
 on the Android device and is automatically deleted when the app is
-uninstalled. History can also be cleared manually at any time. The device
-advertising identifier is managed at the Android OS level and can be reset
-or limited anytime in phone settings.
+uninstalled. History can also be cleared manually at any time. The app does not request the advertising ID. To see the age screen again,
+clear the app data in Android settings.
 
 ## 11. Changes to this policy
 
@@ -258,4 +262,4 @@ is always available at the URL provided in the store listing.
 ## 12. Contact
 
 For questions about this policy or data handling, contact:
-ra1111vvhh@gmail.com.
+**ra1111vvhh@gmail.com**.
